@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    .tile { fill: #202020; }
+    .face { fill: #fafafa; }
+    @media (prefers-color-scheme: dark) {
+      .tile { fill: #ededed; }
+      .face { fill: #202020; }
+    }
+  </style>
+  <rect class="tile" x="2" y="2" width="60" height="60" rx="18"/>
+  <text class="face" x="32" y="40" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" font-size="25" font-weight="700" letter-spacing="-1">o_O</text>
+</svg>
